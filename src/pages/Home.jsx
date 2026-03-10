@@ -5,6 +5,9 @@ import { Typewriter } from "react-simple-typewriter";
 import { Link } from "react-router-dom";
 import { useRef } from "react";
 import heroImg from "../assets/hero.png";
+import { ArrowBigDownDashIcon, ArrowRight
+
+ } from "lucide-react";
 
 function Home() {
   const quoteRef = useRef(null);
@@ -25,10 +28,10 @@ function Home() {
   return (
     <div className="bg-black text-white">
       {/* Hero Section */}
-      <div className="min-h-screen flex items-center justify-center px-6 md:px-12">
-        <div className="max-w-7xl w-full grid grid-cols-1 md:grid-cols-2 items-center gap-10">
+      <div className=" min-h-fit mt-24 sm:mt-auto sm:min-h-screen flex flex-col items-center justify-center px-6 md:px-12 my-auto">
+        <div className="max-w-7xl w-full grid grid-cols-1 md:grid-cols-2 justify-center items-center gap-4">
           {/* Left Content */}
-          <div className="space-y-6">
+          <div className="space-y-6 mx-auto w-full max-w-sm px-4 sm:max-w-xl md:max-w-4xl lg:max-w-5xl">
             <motion.h1
               className="sm:text-3xl md:text-5xl text-2xl font-bold text-[#00BFFF]"
               initial={{ opacity: 0, y: -50 }}
@@ -48,7 +51,7 @@ function Home() {
                 words={[
                   "React Developer",
                   "Frontend Engineer",
-                  "Working as ASE",
+                  "Associate Software Engineer",
                 ]}
                 loop
                 cursor
@@ -66,7 +69,7 @@ function Home() {
               transition={{ delay: 1 }}
             >
               <a
-                 href="https://drive.google.com/file/d/1cekeD9zPc0zD4SGF_HDsBrPriLIdygGE/view?usp=drivesdk"
+                href="https://drive.google.com/file/d/1cekeD9zPc0zD4SGF_HDsBrPriLIdygGE/view?usp=drivesdk"
                 download
                 target="_blank"
                 className="bg-[#00BFFF] text-white px-6 py-2 rounded hover:bg-sky-300 transition"
@@ -77,14 +80,14 @@ function Home() {
                 to="/contact"
                 className="border border-[#00BFFF] text-white px-6 py-2 rounded hover:bg-[#00BFFF] transition"
               >
-                Hire Me
+                Connect Me
               </Link>
             </motion.div>
           </div>
 
           {/* Right Image */}
           <motion.div
-            className="w-full flex justify-center"
+            className="w-full flex justify-center "
             initial={{ opacity: 0, x: 100 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
@@ -95,6 +98,16 @@ function Home() {
               className="w-72 md:w-96 object-contain rounded-2xl shadow-lg"
             />
           </motion.div>
+        </div>
+        <div className="flex justify-center my-4 md:hidden">
+          <Link
+            to="/about"
+            className="border border-[#00BFFF] text-white px-6 py-2.5 rounded hover:bg-[#00BFFF] transition flex items-center gap-2"
+          >
+            Want to Know More About Me <ArrowRight
+
+ size={20} />
+          </Link>
         </div>
       </div>
 
@@ -167,6 +180,18 @@ function Home() {
           ))}
         </motion.div>
       </div>
+
+      <div className="flex justify-center my-4 md:hidden">
+        <Link
+          to="/projects"
+          className="border border-[#00BFFF] text-white px-6 py-2.5 rounded hover:bg-[#00BFFF] transition flex items-center gap-2"
+        >
+          Visit My Project & Learning <ArrowRight
+
+ size={20} />
+        </Link>
+      </div>
+
       <section className="px-6 py-20 bg-zinc-950 text-zinc-200" id="skills">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-4xl font-bold mb-14 text-center tracking-wide">
